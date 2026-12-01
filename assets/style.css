@@ -1511,3 +1511,11 @@ img.flag,
 .butt-saved { color: #fff; font-size: 1.05rem; font-weight: 700; }
 .butt-saved b { color: var(--accent); font-size: 1.35em; font-variant-numeric: tabular-nums; }
 .butt-saved.pop b { display: inline-block; animation: bump 0.35s ease; }
+
+/* ---------- Full press list ---------- */
+.press-details { margin-top: 28px; }
+.press-groups { columns: 2 320px; column-gap: 32px; padding-top: 4px; }
+.press-group { break-inside: avoid; }
+.press-group h3 { font-size: 0.98rem; color: var(--primary-700); margin: 14px 0 6px; }
+.press-group ul { margin: 0; padding-left: 1.1em; }
+.press-group li { font-size: 0.9rem; line-height: 1.55; color: var(--ink); margin: 3px 0; }
